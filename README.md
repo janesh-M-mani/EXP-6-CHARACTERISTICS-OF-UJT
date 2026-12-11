@@ -14,8 +14,11 @@ UJT is the Uni Junction Transistor. It is a three-terminal device. The three ter
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
- 
+ <img width="1280" height="720" alt="WhatsApp Image 2026-12-11 at 2 07 22 PM" src="https://github.com/user-attachments/assets/2d5625c1-cbd3-4b6e-9cb3-7cfd02f12002" />
+
 Reference circuit diagram reproduced from the supplied record.
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-11 at 2 07 43 PM" src="https://github.com/user-attachments/assets/d3e6314a-40fa-498f-8909-c578d60ee9e7" />
+
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
@@ -34,6 +37,7 @@ VP = VD + ηVBB
 Therefore, η = (VP − VD) / VBB
 Find the value of VP from the graph and calculate η. Similarly, determine the intrinsic stand-off ratio for all values of VBB.
 9. OBSERVATION
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-11 at 2 07 50 PM" src="https://github.com/user-attachments/assets/2e327f90-3cae-42bf-9be7-3a190f7666cc" />
 
 Simulation Results:
 
@@ -46,21 +50,9 @@ VE (V)	IE (mA)	VE (V)	IE (mA)
 			
 			
 			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
 10. CALCULATION
 
+<img width="1280" height="720" alt="WhatsApp Image 2026-12-11 at 2 08 55 PM" src="https://github.com/user-attachments/assets/453cce14-8480-4f50-a447-7f55d5f6ba60" />
 
 
 For VBB = 5 V:
